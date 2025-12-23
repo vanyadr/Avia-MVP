@@ -1,0 +1,26 @@
+@use "../../../styles/_variables" as *;
+@use "../../../styles/_mixins" as *;
+
+.services {
+   display: grid;
+   grid-template-columns: 2fr 1fr;
+   gap: 0.8rem;
+
+   @include tablet {
+      grid-template-columns: 1fr;
+   }
+}
+.card {
+   margin-bottom: 0.8rem;
+}
+.card:last-child {
+   margin-bottom: 0;
+}
+.totalsWrapper {
+   height: 100%;
+   position: relative;
+}
+.totals {
+   position: sticky;
+   top: 0.8rem;
+}

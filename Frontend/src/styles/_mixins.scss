@@ -1,0 +1,55 @@
+@mixin centerItem() {
+   display: flex;
+   justify-content: center;
+   align-items: center;
+}
+@mixin pc {
+   @media (max-width: 1800px) {
+      @content;
+   }
+}
+@mixin laptop {
+   @media (max-width: 1400px) {
+      @content;
+   }
+}
+@mixin tablet {
+   @media (max-width: 1024px) {
+      @content;
+   }
+}
+@mixin mobile {
+   @media (max-width: 768px) {
+      @content;
+   }
+}
+@mixin pcPlus {
+   @media (min-width: 1801px) {
+      @content;
+   }
+}
+@mixin laptopPlus {
+   @media (min-width: 1401px) {
+      @content;
+   }
+}
+@mixin tabletPlus {
+   @media (min-width: 1025px) {
+      @content;
+   }
+}
+@mixin mobilePlus {
+   @media (min-width: 769px) {
+      @content;
+   }
+}
+@mixin mobileAlbum {
+   @media (orientation: landscape) and (max-height: 768px) {
+      @content;
+   }
+}
+@mixin isTouchScreen {
+   @media (pointer: coarse) {
+      @content;
+   }
+}

@@ -1,0 +1,14 @@
+@use "../../../styles/_variables" as *;
+@use "../../../styles/_mixins" as *;
+
+.container {
+   width: 100%;
+   padding: 1rem;
+   border-radius: 0.8rem;
+   border: 0.5px solid $c-els-1;
+
+   @include tablet {
+      border-radius: 0.4rem;
+      padding: 0.6rem;
+   }
+}

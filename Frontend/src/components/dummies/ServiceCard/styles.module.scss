@@ -1,0 +1,45 @@
+@use "../../../styles/_variables" as *;
+@use "../../../styles/_mixins" as *;
+
+.cardInner {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+}
+.title {
+   font-weight: 600;
+   font-size: 1rem;
+
+   @include tablet {
+      font-size: 0.6rem;
+   }
+}
+.priceBlock {
+   display: flex;
+   align-items: center;
+   gap: 0.4rem;
+}
+.price {
+   font-weight: 600;
+   font-size: 1rem;
+
+   @include tablet {
+      font-size: 0.6rem;
+   }
+}
+.button {
+   font-size: 0.8rem;
+   background: $c-els-2;
+   padding: 0.4rem 0.8rem;
+   border-radius: 0.4rem;
+   color: $c-text-2;
+   transition: opacity 0.2s;
+
+   @include tablet {
+      font-size: 0.6rem;
+      padding: 0.3rem 0.5rem;
+   }
+}
+.button:active {
+   opacity: 0.9;
+}

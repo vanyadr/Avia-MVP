@@ -1,0 +1,21 @@
+@use "../../../styles/_variables" as *;
+@use "../../../styles/_mixins" as *;
+
+.wrapper {
+   @include centerItem();
+   height: 100vh;
+   width: 100%;
+
+   p {
+      font-weight: 600;
+      font-size: 5rem;
+      text-align: center;
+
+      @include laptop {
+         font-size: 3rem;
+      }
+      @include mobile {
+         font-size: 2rem;
+      }
+   }
+}

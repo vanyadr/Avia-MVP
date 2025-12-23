@@ -1,0 +1,19 @@
+@use "../../../styles/_variables" as *;
+@use "../../../styles/_mixins" as *;
+
+.button {
+   width: 100%;
+}
+.info {
+   margin-bottom: 0.8rem;
+}
+.cartList {
+   margin-bottom: 0.8rem;
+   display: flex;
+   flex-direction: column;
+   gap: 0.4rem;
+}
+.cartItem {
+   display: flex;
+   justify-content: space-between;
+}
